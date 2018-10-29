@@ -6,4 +6,4 @@
 * [Manual de usuario](https://github.com/SebLavK/PracticaBuscaminas-BASE18-19/wiki/Manual-de-usuario)
 * Manual de instalación.
 * Mejoras propuestas.
-* Página web del autor.
+* [Página web del autor](www.linkedin.com/in/sebas-lavigne)
