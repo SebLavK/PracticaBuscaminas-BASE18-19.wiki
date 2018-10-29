@@ -3,4 +3,4 @@
 * [Manual de usuario](https://github.com/SebLavK/PracticaBuscaminas-BASE18-19/wiki/Manual-de-usuario)
 * Enlace
 * Enlace
-* Enlace
+* [Página web del autor](www.linkedin.com/in/sebas-lavigne)
