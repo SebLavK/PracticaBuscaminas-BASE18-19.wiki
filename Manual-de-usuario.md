@@ -17,6 +17,7 @@ El juego se controla mediante el ratón, y tiene tres controles:
 * **Click izquierdo** en una casilla para destapar una mina.
 * **Click derecho** en una casilla para marcarla con una bandera, con un interrogante o desmarcarla.
 * **Click derecho** junto a **click izquierdo** en una casilla destapada para abrir las casillas adyacentes.
+
 Algunas acciones no tienen efecto:
 * Las casillas marcadas no se pueden destapar hasta que se desmarquen.
 * Si se hace click doble sobre una casilla destapada, las casillas con bandera a su alrededor no se destapan.
